@@ -1,0 +1,14 @@
+{
+  "name": "openmath-tr",
+  "version": "0.1.0",
+  "description": "Türkçe ve İngilizce matematik soru üretimi ve adım adım çözüm araçları",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": "./src/index.js",
+  "bin": {"openmath-tr": "./src/cli.js"},
+  "files": ["src", "README.md", "README.en.md", "LICENSE"],
+  "scripts": {"test": "node --test", "demo": "node src/cli.js"},
+  "keywords": ["math", "education", "turkish", "fractions", "lgs"],
+  "license": "MIT",
+  "engines": {"node": ">=20"}
+}
