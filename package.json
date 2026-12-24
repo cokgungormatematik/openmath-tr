@@ -4,11 +4,49 @@
   "description": "Türkçe ve İngilizce matematik soru üretimi ve adım adım çözüm araçları",
   "type": "module",
   "main": "./src/index.js",
-  "exports": "./src/index.js",
-  "bin": {"openmath-tr": "./src/cli.js"},
-  "files": ["src", "README.md", "README.en.md", "LICENSE"],
-  "scripts": {"test": "node --test", "demo": "node src/cli.js"},
-  "keywords": ["math", "education", "turkish", "fractions", "lgs"],
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "bin": {
+    "openmath-tr": "./src/cli.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/cli.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cokgungormatematik/openmath-tr.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cokgungormatematik/openmath-tr/issues"
+  },
+  "homepage": "https://github.com/cokgungormatematik/openmath-tr#readme",
+  "author": "Polat Çokgüngör",
+  "keywords": [
+    "math",
+    "mathematics",
+    "education",
+    "turkish",
+    "worksheet",
+    "fractions",
+    "lgs",
+    "cli",
+    "zero-dependencies"
+  ],
   "license": "MIT",
-  "engines": {"node": ">=20"}
+  "engines": {
+    "node": ">=20"
+  }
 }
