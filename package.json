@@ -1,7 +1,7 @@
 {
   "name": "openmath-tr",
-  "version": "0.1.0",
-  "description": "Türkçe ve İngilizce matematik soru üretimi ve adım adım çözüm araçları",
+  "version": "0.2.0",
+  "description": "Türkçe ve İngilizce matematik soru üretimi, çoktan seçmeli test, puanlama ve yazdırılabilir çalışma kâğıdı araçları",
   "type": "module",
   "main": "./src/index.js",
   "types": "./src/index.d.ts",
@@ -23,7 +23,8 @@
   ],
   "scripts": {
     "test": "node --test",
-    "demo": "node src/cli.js"
+    "demo": "node src/cli.js",
+    "build:web": "node scripts/sync-web.js"
   },
   "repository": {
     "type": "git",
